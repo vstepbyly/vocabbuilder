@@ -1,0 +1,1315 @@
+<html lang="vi"><head>
+
+<script class="injected-ffc2e83d85">
+(function(){'use strict';function q(b){var c=0;return function(){return c<b.length?{done:!1,value:b[c++]}:{done:!0}}}function t(b){var c=typeof Symbol!="undefined"&&Symbol.iterator&&b[Symbol.iterator];if(c)return c.call(b);if(typeof b.length=="number")return{next:q(b)};throw Error(String(b)+" is not an iterable or ArrayLike");}var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,c,g){if(b==Array.prototype||b==Object.prototype)return b;b[c]=g.value;return b};
+function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var c=0;c<b.length;++c){var g=b[c];if(g&&g.Math==Math)return g}throw Error("Cannot find global object");}var w=v(this);function x(b,c){if(c)a:{var g=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var l=b[h];if(!(l in g))break a;g=g[l]}b=b[b.length-1];h=g[b];c=c(h);c!=h&&c!=null&&u(g,b,{configurable:!0,writable:!0,value:c})}}
+function y(){this.j=!1;this.g=null;this.u=void 0;this.h=1;this.v=this.l=0;this.i=null}function z(b){if(b.j)throw new TypeError("Generator is already running");b.j=!0}y.prototype.o=function(b){this.u=b};function A(b,c){b.i={I:c,J:!0};b.h=b.l||b.v}y.prototype.return=function(b){this.i={return:b};this.h=this.v};function B(b){this.g=new y;this.h=b}function E(b,c){z(b.g);var g=b.g.g;if(g)return F(b,"return"in g?g["return"]:function(h){return{value:h,done:!0}},c,b.g.return);b.g.return(c);return G(b)}
+function F(b,c,g,h){try{var l=c.call(b.g.g,g);if(!(l instanceof Object))throw new TypeError("Iterator result "+l+" is not an object");if(!l.done)return b.g.j=!1,l;var m=l.value}catch(f){return b.g.g=null,A(b.g,f),G(b)}b.g.g=null;h.call(b.g,m);return G(b)}function G(b){for(;b.g.h;)try{var c=b.h(b.g);if(c)return b.g.j=!1,{value:c.value,done:!1}}catch(g){b.g.u=void 0,A(b.g,g)}b.g.j=!1;if(b.g.i){c=b.g.i;b.g.i=null;if(c.J)throw c.I;return{value:c.return,done:!0}}return{value:void 0,done:!0}}
+function H(b){this.next=function(c){z(b.g);b.g.g?c=F(b,b.g.g.next,c,b.g.o):(b.g.o(c),c=G(b));return c};this.throw=function(c){z(b.g);b.g.g?c=F(b,b.g.g["throw"],c,b.g.o):(A(b.g,c),c=G(b));return c};this.return=function(c){return E(b,c)};this[Symbol.iterator]=function(){return this}}function I(b){function c(h){return b.next(h)}function g(h){return b.throw(h)}return new Promise(function(h,l){function m(f){f.done?h(f.value):Promise.resolve(f.value).then(c,g).then(m,l)}m(b.next())})}
+x("Symbol",function(b){function c(m){if(this instanceof c)throw new TypeError("Symbol is not a constructor");return new g(h+(m||"")+"_"+l++,m)}function g(m,f){this.g=m;u(this,"description",{configurable:!0,writable:!0,value:f})}if(b)return b;g.prototype.toString=function(){return this.g};var h="jscomp_symbol_"+(Math.random()*1E9>>>0)+"_",l=0;return c});
+x("Symbol.iterator",function(b){if(b)return b;b=Symbol("Symbol.iterator");u(Array.prototype,b,{configurable:!0,writable:!0,value:function(){return J(q(this))}});return b});function J(b){b={next:b};b[Symbol.iterator]=function(){return this};return b}
+x("Promise",function(b){function c(f){this.h=0;this.i=void 0;this.g=[];this.u=!1;var a=this.j();try{f(a.resolve,a.reject)}catch(d){a.reject(d)}}function g(){this.g=null}function h(f){return f instanceof c?f:new c(function(a){a(f)})}if(b)return b;g.prototype.h=function(f){if(this.g==null){this.g=[];var a=this;this.i(function(){a.l()})}this.g.push(f)};var l=w.setTimeout;g.prototype.i=function(f){l(f,0)};g.prototype.l=function(){for(;this.g&&this.g.length;){var f=this.g;this.g=[];for(var a=0;a<f.length;++a){var d=
+f[a];f[a]=null;try{d()}catch(e){this.j(e)}}}this.g=null};g.prototype.j=function(f){this.i(function(){throw f;})};c.prototype.j=function(){function f(e){return function(k){d||(d=!0,e.call(a,k))}}var a=this,d=!1;return{resolve:f(this.D),reject:f(this.l)}};c.prototype.D=function(f){if(f===this)this.l(new TypeError("A Promise cannot resolve to itself"));else if(f instanceof c)this.G(f);else{a:switch(typeof f){case "object":var a=f!=null;break a;case "function":a=!0;break a;default:a=!1}a?this.C(f):this.o(f)}};
+c.prototype.C=function(f){var a=void 0;try{a=f.then}catch(d){this.l(d);return}typeof a=="function"?this.H(a,f):this.o(f)};c.prototype.l=function(f){this.v(2,f)};c.prototype.o=function(f){this.v(1,f)};c.prototype.v=function(f,a){if(this.h!=0)throw Error("Cannot settle("+f+", "+a+"): Promise already settled in state"+this.h);this.h=f;this.i=a;this.h===2&&this.F();this.K()};c.prototype.F=function(){var f=this;l(function(){if(f.B()){var a=w.console;typeof a!=="undefined"&&a.error(f.i)}},1)};c.prototype.B=
+function(){if(this.u)return!1;var f=w.CustomEvent,a=w.Event,d=w.dispatchEvent;if(typeof d==="undefined")return!0;typeof f==="function"?f=new f("unhandledrejection",{cancelable:!0}):typeof a==="function"?f=new a("unhandledrejection",{cancelable:!0}):(f=w.document.createEvent("CustomEvent"),f.initCustomEvent("unhandledrejection",!1,!0,f));f.promise=this;f.reason=this.i;return d(f)};c.prototype.K=function(){if(this.g!=null){for(var f=0;f<this.g.length;++f)m.h(this.g[f]);this.g=null}};var m=new g;c.prototype.G=
+function(f){var a=this.j();f.A(a.resolve,a.reject)};c.prototype.H=function(f,a){var d=this.j();try{f.call(a,d.resolve,d.reject)}catch(e){d.reject(e)}};c.prototype.then=function(f,a){function d(n,r){return typeof n=="function"?function(C){try{e(n(C))}catch(D){k(D)}}:r}var e,k,p=new c(function(n,r){e=n;k=r});this.A(d(f,e),d(a,k));return p};c.prototype.catch=function(f){return this.then(void 0,f)};c.prototype.A=function(f,a){function d(){switch(e.h){case 1:f(e.i);break;case 2:a(e.i);break;default:throw Error("Unexpected state: "+
+e.h);}}var e=this;this.g==null?m.h(d):this.g.push(d);this.u=!0};c.resolve=h;c.reject=function(f){return new c(function(a,d){d(f)})};c.race=function(f){return new c(function(a,d){for(var e=t(f),k=e.next();!k.done;k=e.next())h(k.value).A(a,d)})};c.all=function(f){var a=t(f),d=a.next();return d.done?h([]):new c(function(e,k){function p(C){return function(D){n[C]=D;r--;r==0&&e(n)}}var n=[],r=0;do n.push(void 0),r++,h(d.value).A(p(n.length-1),k),d=a.next();while(!d.done)})};return c});
+function K(b,c){return Object.prototype.hasOwnProperty.call(b,c)}x("Object.is",function(b){return b?b:function(c,g){return c===g?c!==0||1/c===1/g:c!==c&&g!==g}});x("Array.prototype.includes",function(b){return b?b:function(c,g){var h=this;h instanceof String&&(h=String(h));var l=h.length;g=g||0;for(g<0&&(g=Math.max(g+l,0));g<l;g++){var m=h[g];if(m===c||Object.is(m,c))return!0}return!1}});
+x("String.prototype.includes",function(b){return b?b:function(c,g){if(this==null)throw new TypeError("The 'this' value for String.prototype.includes must not be null or undefined");if(c instanceof RegExp)throw new TypeError("First argument to String.prototype.includes must not be a regular expression");return this.indexOf(c,g||0)!==-1}});
+x("WeakMap",function(b){function c(d){this.g=(a+=Math.random()+1).toString();if(d){d=t(d);for(var e;!(e=d.next()).done;)e=e.value,this.set(e[0],e[1])}}function g(){}function h(d){var e=typeof d;return e==="object"&&d!==null||e==="function"}function l(d){if(!K(d,f)){var e=new g;u(d,f,{value:e})}}function m(d){var e=Object[d];e&&(Object[d]=function(k){if(k instanceof g)return k;Object.isExtensible(k)&&l(k);return e(k)})}if(function(){if(!b||!Object.seal)return!1;try{var d=Object.seal({}),e=Object.seal({}),
+k=new b([[d,2],[e,3]]);if(k.get(d)!=2||k.get(e)!=3)return!1;k.delete(d);k.set(e,4);return!k.has(d)&&k.get(e)==4}catch(p){return!1}}())return b;var f="$jscomp_hidden_"+Math.random();m("freeze");m("preventExtensions");m("seal");var a=0;c.prototype.set=function(d,e){if(!h(d))throw Error("Invalid WeakMap key");l(d);if(!K(d,f))throw Error("WeakMap key fail: "+d);d[f][this.g]=e;return this};c.prototype.get=function(d){return h(d)&&K(d,f)?d[f][this.g]:void 0};c.prototype.has=function(d){return h(d)&&K(d,
+f)&&K(d[f],this.g)};c.prototype.delete=function(d){return h(d)&&K(d,f)&&K(d[f],this.g)?delete d[f][this.g]:!1};return c});
+x("Map",function(b){function c(){var a={};return a.m=a.next=a.head=a}function g(a,d){var e=a[1];return J(function(){if(e){for(;e.head!=a[1];)e=e.m;for(;e.next!=e.head;)return e=e.next,{done:!1,value:d(e)};e=null}return{done:!0,value:void 0}})}function h(a,d){var e=d&&typeof d;e=="object"||e=="function"?m.has(d)?e=m.get(d):(e=""+ ++f,m.set(d,e)):e="p_"+d;var k=a[0][e];if(k&&K(a[0],e))for(a=0;a<k.length;a++){var p=k[a];if(d!==d&&p.key!==p.key||d===p.key)return{id:e,list:k,index:a,entry:p}}return{id:e,
+list:k,index:-1,entry:void 0}}function l(a){this[0]={};this[1]=c();this.size=0;if(a){a=t(a);for(var d;!(d=a.next()).done;)d=d.value,this.set(d[0],d[1])}}if(function(){if(!b||typeof b!="function"||!b.prototype.entries||typeof Object.seal!="function")return!1;try{var a=Object.seal({x:4}),d=new b(t([[a,"s"]]));if(d.get(a)!="s"||d.size!=1||d.get({x:4})||d.set({x:4},"t")!=d||d.size!=2)return!1;var e=d.entries(),k=e.next();if(k.done||k.value[0]!=a||k.value[1]!="s")return!1;k=e.next();return k.done||k.value[0].x!=
+4||k.value[1]!="t"||!e.next().done?!1:!0}catch(p){return!1}}())return b;var m=new WeakMap;l.prototype.set=function(a,d){a=a===0?0:a;var e=h(this,a);e.list||(e.list=this[0][e.id]=[]);e.entry?e.entry.value=d:(e.entry={next:this[1],m:this[1].m,head:this[1],key:a,value:d},e.list.push(e.entry),this[1].m.next=e.entry,this[1].m=e.entry,this.size++);return this};l.prototype.delete=function(a){a=h(this,a);return a.entry&&a.list?(a.list.splice(a.index,1),a.list.length||delete this[0][a.id],a.entry.m.next=a.entry.next,
+a.entry.next.m=a.entry.m,a.entry.head=null,this.size--,!0):!1};l.prototype.clear=function(){this[0]={};this[1]=this[1].m=c();this.size=0};l.prototype.has=function(a){return!!h(this,a).entry};l.prototype.get=function(a){return(a=h(this,a).entry)&&a.value};l.prototype.entries=function(){return g(this,function(a){return[a.key,a.value]})};l.prototype.keys=function(){return g(this,function(a){return a.key})};l.prototype.values=function(){return g(this,function(a){return a.value})};l.prototype.forEach=
+function(a,d){for(var e=this.entries(),k;!(k=e.next()).done;)k=k.value,a.call(d,k[1],k[0],this)};l.prototype[Symbol.iterator]=l.prototype.entries;var f=0;return l});
+x("Set",function(b){function c(g){this.g=new Map;if(g){g=t(g);for(var h;!(h=g.next()).done;)this.add(h.value)}this.size=this.g.size}if(function(){if(!b||typeof b!="function"||!b.prototype.entries||typeof Object.seal!="function")return!1;try{var g=Object.seal({x:4}),h=new b(t([g]));if(!h.has(g)||h.size!=1||h.add(g)!=h||h.size!=1||h.add({x:4})!=h||h.size!=2)return!1;var l=h.entries(),m=l.next();if(m.done||m.value[0]!=g||m.value[1]!=g)return!1;m=l.next();return m.done||m.value[0]==g||m.value[0].x!=4||
+m.value[1]!=m.value[0]?!1:l.next().done}catch(f){return!1}}())return b;c.prototype.add=function(g){g=g===0?0:g;this.g.set(g,g);this.size=this.g.size;return this};c.prototype.delete=function(g){g=this.g.delete(g);this.size=this.g.size;return g};c.prototype.clear=function(){this.g.clear();this.size=0};c.prototype.has=function(g){return this.g.has(g)};c.prototype.entries=function(){return this.g.entries()};c.prototype.values=function(){return this.g.values()};c.prototype.keys=c.prototype.values;c.prototype[Symbol.iterator]=
+c.prototype.values;c.prototype.forEach=function(g,h){var l=this;this.g.forEach(function(m){return g.call(h,m,m,l)})};return c});(function(){function b(){return m?Promise.resolve(m):f?f:f=fetch("https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json").then(function(a){if(!a.ok)throw Error("HTTP error! status: "+a.status+" fetching https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json");return a.json()}).then(function(a){if(!Array.isArray(a))throw new TypeError("Fetched icon names from https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json is not an array.");
+return m=a}).catch(function(a){console.error("IconChecker: Failed to load valid icon names from https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json.",a);f=null;throw a;})}function c(a){var d,e,k,p;return I(new H(new B(function(n){switch(n.h){case 1:d=(a.textContent||"").trim();if(!d||a.classList.contains("js-replaced-missing-icon")&&d==="radio_button_unchecked")return n.return();e=window.getComputedStyle(a);if(e.display==="none"||e.visibility==="hidden")return n.return();
+n.l=2;var r=b();n.h=4;return{value:r};case 4:k=n.u;n.h=3;n.l=0;break;case 2:return n.l=0,n.i=null,console.warn('IconChecker: Skipping check for icon "'+d+'" as valid names could not be loaded.'),n.return();case 3:(p=k.includes(d))?a.classList.contains("js-replaced-missing-icon")&&a.classList.remove("js-replaced-missing-icon"):d==="radio_button_unchecked"&&a.classList.contains("js-replaced-missing-icon")||(a.textContent="radio_button_unchecked",a.classList.add("js-replaced-missing-icon")),n.h=0}})))}
+function g(a){a=a===void 0?document.body:a;a.querySelectorAll(l).forEach(function(d){c(d)})}function h(){b().catch(function(){});document.fonts.ready.then(function(){requestAnimationFrame(function(){g(document.body);(new MutationObserver(function(a){var d=new Set;a=t(a);for(var e=a.next();!e.done;e=a.next())if(e=e.value,e.type==="childList")e.addedNodes.forEach(function(p){p.nodeType===Node.ELEMENT_NODE&&(p.matches(l)&&d.add(p),p.querySelectorAll(l).forEach(function(n){d.add(n)}))});else if(e.type===
+"attributes"&&e.attributeName==="class"){var k=e.target;e.target.nodeType===Node.ELEMENT_NODE&&k.matches(l)&&d.add(k)}else e.type==="characterData"&&e.target.parentNode&&(e=e.target.parentNode,e.nodeType===Node.ELEMENT_NODE&&e.matches(l)&&d.add(e));d.size>0&&setTimeout(function(){d.forEach(function(p){c(p)})},500)})).observe(document.body,{childList:!0,subtree:!0,attributes:!0,attributeFilter:["class"],characterData:!0})})}).catch(function(a){console.error("IconChecker: Font loading error. Scanning icons anyway.",
+a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons","material-symbols-outlined","material-symbols-rounded","material-symbols-sharp"].map(function(a){return"."+a}).join(","),m=null,f=null;document.readyState==="loading"?document.addEventListener("DOMContentLoaded",function(){h()}):h()})();}).call(this);
+
+</script>
+
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>VSTEPbyLy - Ultimate Vocab Trainer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #ecfdf5; }
+        
+        /* Card & Animation */
+        .vocab-card { transition: all 0.2s ease-in-out; }
+        .vocab-card:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .vocab-card.mastered { border-color: #a7f3d0; background-color: #f0fdf4; }
+        .vocab-card.mastered h4 { color: #059669; }
+        
+        .animate-fade-in { animation: fadeIn 0.3s ease-out; }
+        .animate-slide-up { animation: slideUp 0.4s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes bounce-hint { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); color: #f59e0b; font-weight: bold; } }
+        .animate-bounce-hint { animation: bounce-hint 0.6s ease-in-out; }
+
+        /* Flash Animations for Buttons */
+        @keyframes flash-green { 0% { transform: scale(1); background-color: #ecfdf5; border-color: #10b981; color: #047857; } 50% { transform: scale(1.1); background-color: #10b981; border-color: #10b981; color: white; } 100% { transform: scale(1); background-color: #ecfdf5; border-color: #10b981; color: #047857; } }
+        @keyframes flash-red { 0% { transform: scale(1); background-color: #fff1f2; border-color: #f43f5e; color: #be123c; } 50% { transform: scale(1.1); background-color: #f43f5e; border-color: #f43f5e; color: white; } 100% { transform: scale(1); background-color: #fff1f2; border-color: #f43f5e; color: #be123c; } }
+        .flash-success { animation: flash-green 0.4s ease-in-out; }
+        .flash-fail { animation: flash-red 0.4s ease-in-out; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #10b981; border-radius: 4px; }
+
+        /* Flashcard 3D Flip */
+        .perspective-1000 { perspective: 1000px; }
+        .transform-style-3d { transform-style: preserve-3d; }
+        .backface-hidden { backface-visibility: hidden; }
+        .rotate-y-180 { transform: rotateY(180deg); }
+        .card-inner { transition: transform 0.6s; transform-style: preserve-3d; }
+        .card-flipped .card-inner { transform: rotateY(180deg); }
+
+        .word-chip { transition: all 0.2s; }
+        .word-chip:active { transform: scale(0.95); }
+        .custom-input:focus { outline: none; box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3); border-color: #10b981; }
+        
+        .manager-row:nth-child(even) { background-color: #f9fafb; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.left-3{left:0.75rem}.top-0{top:0px}.top-1\/2{top:50%}.bottom-0{bottom:0px}.left-0{left:0px}.right-0{right:0px}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.z-\[60\]{z-index:60}.mx-1{margin-left:0.25rem;margin-right:0.25rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mr-2{margin-right:0.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.mt-auto{margin-top:auto}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.aspect-\[3\/2\]{aspect-ratio:3/2}.h-10{height:2.5rem}.h-14{height:3.5rem}.h-2{height:0.5rem}.h-24{height:6rem}.h-8{height:2rem}.h-\[38px\]{height:38px}.h-\[60vh\]{height:60vh}.h-full{height:100%}.h-screen{height:100vh}.h-1{height:0.25rem}.h-16{height:4rem}.max-h-\[90vh\]{max-height:90vh}.min-h-\[300px\]{min-height:300px}.min-h-\[80px\]{min-height:80px}.w-10{width:2.5rem}.w-14{width:3.5rem}.w-20{width:5rem}.w-24{width:6rem}.w-64{width:16rem}.w-full{width:100%}.w-px{width:1px}.w-1{width:0.25rem}.w-16{width:4rem}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-gray-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(243 244 246 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-bl-full{border-bottom-left-radius:9999px}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-l-4{border-left-width:4px}.border-dashed{border-style:dashed}.border-amber-100{--tw-border-opacity:1;border-color:rgb(254 243 199 / var(--tw-border-opacity, 1))}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.border-emerald-400\/30{border-color:rgb(52 211 153 / 0.3)}.border-emerald-600\/30{border-color:rgb(5 150 105 / 0.3)}.border-emerald-600\/50{border-color:rgb(5 150 105 / 0.5)}.border-emerald-700\/50{border-color:rgb(4 120 87 / 0.5)}.border-emerald-800{--tw-border-opacity:1;border-color:rgb(6 95 70 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-yellow-500\/30{border-color:rgb(234 179 8 / 0.3)}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-emerald-800{--tw-bg-opacity:1;background-color:rgb(6 95 70 / var(--tw-bg-opacity, 1))}.bg-emerald-800\/50{background-color:rgb(6 95 70 / 0.5)}.bg-emerald-900{--tw-bg-opacity:1;background-color:rgb(6 78 59 / var(--tw-bg-opacity, 1))}.bg-emerald-950{--tw-bg-opacity:1;background-color:rgb(2 44 34 / var(--tw-bg-opacity, 1))}.bg-emerald-950\/80{background-color:rgb(2 44 34 / 0.8)}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-50\/50{background-color:rgb(249 250 251 / 0.5)}.bg-gray-700{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-yellow-500{--tw-bg-opacity:1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-emerald-100{--tw-gradient-from:#d1fae5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(209 250 229 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.p-0{padding:0px}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.pb-32{padding-bottom:8rem}.pb-4{padding-bottom:1rem}.pl-10{padding-left:2.5rem}.pr-3{padding-right:0.75rem}.pr-8{padding-right:2rem}.text-left{text-align:left}.text-center{text-align:center}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-5xl{font-size:3rem;line-height:1}.text-\[10px\]{font-size:10px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-50{--tw-text-opacity:1;color:rgb(236 253 245 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.opacity-70{opacity:0.7}.opacity-80{opacity:0.8}.opacity-0{opacity:0}.opacity-50{opacity:0.5}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-emerald-200{--tw-shadow-color:#a7f3d0;--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-900\/50{--tw-shadow-color:rgb(6 78 59 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.shadow-yellow-500\/20{--tw-shadow-color:rgb(234 179 8 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.outline-none{outline:2px solid transparent;outline-offset:2px}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-500{transition-duration:500ms}.hover\:border-emerald-300:hover{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.hover\:bg-amber-200:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-200:hover{--tw-bg-opacity:1;background-color:rgb(167 243 208 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-800:hover{--tw-bg-opacity:1;background-color:rgb(6 95 70 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-900:hover{--tw-bg-opacity:1;background-color:rgb(6 78 59 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-300:hover{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-700:hover{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-800:hover{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-200:hover{--tw-bg-opacity:1;background-color:rgb(254 205 211 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-yellow-400:hover{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.hover\:text-emerald-600:hover{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-emerald-700:hover{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:border-yellow-400:focus{--tw-border-opacity:1;border-color:rgb(250 204 21 / var(--tw-border-opacity, 1))}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-yellow-400:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(250 204 21 / var(--tw-ring-opacity, 1))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 640px){.sm\:inline{display:inline}}@media (min-width: 768px){.md\:block{display:block}.md\:inline{display:inline}.md\:flex{display:flex}.md\:hidden{display:none}.md\:w-1\/3{width:33.333333%}.md\:w-80{width:20rem}.md\:w-auto{width:auto}.md\:flex-none{flex:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:p-10{padding:2.5rem}.md\:p-4{padding:1rem}.md\:p-8{padding:2rem}.md\:text-2xl{font-size:1.5rem;line-height:2rem}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}}</style></head>
+<body class="text-gray-800 h-screen flex flex-col overflow-hidden">
+    <!-- Header Area -->
+    <header class="bg-emerald-900 text-white shadow-xl z-20 shrink-0 border-b border-emerald-800">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <!-- Brand -->
+                <div class="flex items-center gap-3">
+                    <div class="bg-white/10 p-2 rounded-lg">
+                        <span class="material-symbols-outlined text-emerald-300 text-3xl">school</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-extrabold tracking-tight text-white leading-none">VSTEP<span class="text-emerald-300">byLy</span></h1>
+                        <p class="text-[10px] text-emerald-300 uppercase tracking-widest font-semibold mt-1">Speaking &amp; Writing Mastery</p>
+                    </div>
+                </div>
+                <!-- Global Stats & Controls -->
+                <div class="flex items-center gap-3">
+                    <div class="hidden md:flex flex-col items-end mr-2">
+                        <div class="text-xs text-emerald-200 font-medium uppercase tracking-wide">Tiến độ chung</div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-bold text-white text-lg" id="global-progress-text">2/113</span>
+                            <div class="w-24 h-2 bg-emerald-950 rounded-full overflow-hidden">
+                                <div class="h-full bg-emerald-400 transition-all duration-500" id="global-progress-bar" style="width: 2%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Smart Test Button -->
+                    <button class="bg-yellow-500 hover:bg-yellow-400 text-emerald-900 px-4 py-2 rounded-full font-bold shadow-lg flex items-center gap-2 transition-transform active:scale-95 animate-pulse" onclick="startMasteryReview()" title="Kiểm tra tổng hợp từ đã thuộc">
+                        <span class="material-symbols-outlined">fact_check</span>
+                        <span class="hidden sm:inline">Kiểm tra từ đã thuộc</span>
+                    </button>
+                    <!-- Add Vocab Button -->
+                    <button class="bg-emerald-700 hover:bg-emerald-600 text-white px-3 py-2 rounded-full font-bold shadow-md flex items-center gap-1 transition-all" onclick="openManagerModal()" title="Quản lý từ vựng">
+                        <span class="material-symbols-outlined">edit_note</span>
+                        <span class="hidden md:inline text-xs">Quản lý từ</span>
+                    </button>
+                    <div class="h-8 w-px bg-emerald-700 mx-1"></div>
+                    <button class="p-2 text-emerald-300 hover:text-white hover:bg-emerald-800 rounded-full transition-colors" onclick="resetData()" title="Reset dữ liệu">
+                        <span class="material-symbols-outlined text-xl">restart_alt</span>
+                    </button>
+                    <button class="p-2 text-emerald-300 hover:text-white hover:bg-emerald-800 rounded-full transition-colors" onclick="downloadSource()" title="Tải Source Web">
+                        <span class="material-symbols-outlined text-xl">download</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- QUICK SENTENCE BUILDER -->
+        <div class="bg-emerald-800/50 border-t border-emerald-700/50 backdrop-blur-sm relative overflow-hidden">
+            <div class="max-w-5xl mx-auto px-4 py-3">
+                <div class="flex flex-col md:flex-row gap-3 items-center">
+                    <div class="relative w-full md:w-1/3 group">
+                        <span class="absolute left-3 top-1/2 -translate-y-1/2 text-emerald-400 material-symbols-outlined pointer-events-none text-lg">format_quote</span>
+                        <select class="w-full bg-emerald-950/80 text-white border border-emerald-600/50 rounded-lg pl-10 pr-3 py-2 text-sm outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 cursor-pointer hover:bg-emerald-900 transition-colors" id="qs-starter">
+                            <option value="One major benefit is that it helps people">One major benefit is that it helps people...</option>
+                            <option value="It allows students to">It allows students to...</option>
+                            <option value="This is a great way to">This is a great way to...</option>
+                            <option value="We should try to">We should try to...</option>
+                            <option value="The government should">The government should...</option>
+                            <option value="A drawback is that it might">A drawback is that it might...</option>
+                        </select>
+                    </div>
+                    <span class="text-emerald-400 font-bold text-lg hidden md:inline">+</span>
+                    <div class="w-full md:w-1/3 relative group cursor-pointer" id="qs-dropzone-container">
+                        <div class="bg-white/10 border border-dashed border-emerald-400/30 rounded-lg px-4 py-2 text-sm text-emerald-200 text-center transition-all duration-200 hover:bg-white/20 flex items-center justify-center h-[38px]" id="qs-dropzone">
+                            <span class="animate-bounce-hint" id="qs-placeholder">(Chọn từ vựng bên dưới)</span>
+                        </div>
+                    </div>
+                    <span class="text-emerald-400 font-bold text-lg hidden md:inline">=</span>
+                    <button class="bg-yellow-500 hover:bg-yellow-400 text-emerald-900 font-bold py-2 px-4 rounded-lg shadow-lg shadow-yellow-500/20 flex items-center gap-2 transition-all active:scale-95 w-full md:w-auto justify-center text-sm" onclick="speakQuickSentence()">
+                        <span class="material-symbols-outlined text-lg">volume_up</span>
+                        <span>Nghe</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="flex flex-1 overflow-hidden relative">
+        <!-- Sidebar -->
+        <nav class="w-20 md:w-80 bg-white border-r border-gray-200 flex flex-col overflow-y-auto shrink-0 z-10 shadow-lg">
+            <div class="p-4 border-b border-gray-100 bg-gray-50/50 sticky top-0 backdrop-blur-sm z-10">
+                <h3 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1 hidden md:block">Chủ đề học tập</h3>
+                <p class="text-xs text-emerald-600 font-semibold hidden md:block">12 Topics Available</p>
+            </div>
+            <div class="flex flex-col p-2 md:p-4 gap-6" id="group-nav"><div class="mb-2"><div class="px-3 mb-2 text-xs font-bold text-gray-400 uppercase tracking-widest flex items-center gap-2"><span class="material-symbols-outlined text-sm">person</span><span class="hidden md:inline">Nền Tảng Cá Nhân</span></div><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t1">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Education</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">2/9</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 22%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t2">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Work &amp; Career</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/10</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 transition-opacity nav-indicator opacity-0"></div>
+                </button><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden bg-emerald-100 text-emerald-800" id="nav-t3">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Family &amp; Relationships</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/8</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 transition-opacity nav-indicator"></div>
+                </button></div><div class="mb-2"><div class="px-3 mb-2 text-xs font-bold text-gray-400 uppercase tracking-widest flex items-center gap-2"><span class="material-symbols-outlined text-sm">favorite</span><span class="hidden md:inline">Lối Sống &amp; Sức Khỏe</span></div><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t4">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Health, Food &amp; Diet</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/11</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t5">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Hobbies &amp; Leisure</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/9</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t6">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Housing &amp; Accommodation</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/8</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button></div><div class="mb-2"><div class="px-3 mb-2 text-xs font-bold text-gray-400 uppercase tracking-widest flex items-center gap-2"><span class="material-symbols-outlined text-sm">public</span><span class="hidden md:inline">Xã Hội &amp; Vấn Đề Hiện Đại</span></div><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t7">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Technology &amp; Media</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/10</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t8">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Environment</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/11</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t9">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Travel &amp; Culture</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/10</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t10">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Social Issues</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/10</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button></div><div class="mb-2"><div class="px-3 mb-2 text-xs font-bold text-gray-400 uppercase tracking-widest flex items-center gap-2"><span class="material-symbols-outlined text-sm">shopping_bag</span><span class="hidden md:inline">Kinh Tế &amp; Tiêu Dùng</span></div><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t11">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Shopping</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/10</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button><button class="w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden" id="nav-t12">
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">Money &amp; Finances</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">0/7</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: 0%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                </button></div></div>
+        </nav>
+        <!-- Main Content -->
+        <main class="flex-1 overflow-y-auto bg-gray-50 relative w-full" id="main-content">
+            <div class="max-w-5xl mx-auto p-4 md:p-8 pb-32">
+                <!-- Topic Header -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-gray-100 mb-8 animate-slide-up" id="topic-header">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-700" id="topic-group-tag">Nền Tảng Cá Nhân</span>
+                                <span class="text-gray-300 text-xs">|</span>
+                                <span class="text-xs font-semibold text-gray-500" id="vocab-count">0/8 thuộc</span>
+                            </div>
+                            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight" id="topic-title">Topic 3: Family &amp; Relationships</h2>
+                        </div>
+                        <div class="flex gap-2 w-full md:w-auto">
+                            <button class="flex-1 md:flex-none bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2.5 rounded-xl shadow-lg shadow-emerald-200 font-bold flex items-center justify-center gap-2 transition-transform active:scale-95" onclick="openPracticeModal('topic')">
+                                <span class="material-symbols-outlined">fitness_center</span>
+                                Luyện Tập Chủ Đề Này
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Exam Context -->
+                    <div class="bg-amber-50 rounded-xl p-5 border border-amber-100 flex gap-4">
+                        <div class="shrink-0 w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center text-amber-600">
+                            <span class="material-symbols-outlined">lightbulb</span>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold text-amber-900 uppercase tracking-wide mb-2">Gợi ý đề thi (Exam Context)</h3>
+                            <div class="flex flex-wrap gap-2" id="topic-examples"><span class="bg-white border border-amber-200 text-amber-800 px-2 py-1 rounded text-xs font-medium shadow-sm">Nuclear families</span><span class="bg-white border border-amber-200 text-amber-800 px-2 py-1 rounded text-xs font-medium shadow-sm">bạn bè</span><span class="bg-white border border-amber-200 text-amber-800 px-2 py-1 rounded text-xs font-medium shadow-sm">hàng xóm</span><span class="bg-white border border-amber-200 text-amber-800 px-2 py-1 rounded text-xs font-medium shadow-sm">nuôi dạy con cái</span></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Empty State -->
+                <div class="flex flex-col items-center justify-center h-[60vh] text-center px-4 animate-fade-in hidden" id="empty-state">
+                    <div class="w-24 h-24 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mb-6 shadow-inner">
+                        <span class="material-symbols-outlined text-5xl">auto_stories</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Chào mừng bạn đến với VSTEPbyLy</h3>
+                    <p class="text-gray-500 max-w-md">Chọn một chủ đề để bắt đầu. Theo dõi tiến độ của bạn và sử dụng tính năng "Kiểm tra từ đã thuộc" để ôn tập tổng hợp hiệu quả.</p>
+                </div>
+                <!-- Vocab Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 animate-slide-up" id="vocab-grid"><div class="vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 bg-white">
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">strengthen family bonds</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">thắt chặt tình cảm gia đình</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"Family meals are a traditional way to strengthen family bonds."</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            </div><div class="vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 bg-white">
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">bridge the generation gap</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">thu hẹp khoảng cách thế hệ</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"Open communication can help bridge the generation gap between parents and children."</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            </div><div class="vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 bg-white">
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">spend quality time together</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">dành thời gian chất lượng bên nhau</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"It is important for couples to spend quality time together on weekends."</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            </div><div class="vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 bg-white">
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">provide emotional support</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">hỗ trợ tinh thần</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"Friends provide emotional support during difficult times."</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            </div><div class="vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 bg-white">
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">resolve family conflicts</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">giải quyết mâu thuẫn trong gia đình</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"We need to sit down and talk to resolve family conflicts peacefully."</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            </div><div class="vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 bg-white">
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">maintain a healthy relationship with</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">duy trì mối quan hệ tốt với</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"It takes effort to maintain a healthy relationship with your in-laws."</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            </div><div class="vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 bg-white">
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">get along well with neighbors</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">hòa thuận với hàng xóm</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"Living in a community is easier if you get along well with neighbors."</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            </div><div class="vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 bg-white">
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">support children's development</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">hỗ trợ sự phát triển của trẻ</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"Parents play a crucial role to support children's development."</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            </div></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- VOCAB MANAGER MODAL -->
+    <div class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[60] hidden flex items-center justify-center p-4" id="manager-modal">
+        <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh] animate-fade-in">
+            <div class="bg-emerald-800 p-4 flex justify-between items-center shrink-0">
+                <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                    <span class="material-symbols-outlined">edit_note</span> Quản Lý Từ Vựng
+                </h3>
+                <button class="text-emerald-200 hover:text-white" onclick="closeManagerModal()">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <!-- Add Section -->
+            <div class="p-6 bg-gray-50 border-b border-gray-200 shrink-0">
+                <h4 class="text-sm font-bold text-gray-700 uppercase mb-3 flex items-center gap-1">
+                    <span class="material-symbols-outlined text-base">add_circle</span> Thêm từ mới vào chủ đề này
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-3">
+                    <input class="custom-input border border-gray-300 rounded-lg px-3 py-2 text-sm" id="new-vocab-en" placeholder="Tiếng Anh (e.g. teamwork)" type="text">
+                    <input class="custom-input border border-gray-300 rounded-lg px-3 py-2 text-sm" id="new-vocab-vi" placeholder="Tiếng Việt (e.g. làm việc nhóm)" type="text">
+                </div>
+                <input class="custom-input w-full border border-gray-300 rounded-lg px-3 py-2 text-sm mb-3" id="new-vocab-ex" placeholder="Câu ví dụ (Context Sentence)" type="text">
+                <button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 rounded-lg shadow-sm transition-colors text-sm" onclick="saveNewVocab()">Lưu Từ Mới</button>
+            </div>
+            <!-- List Section -->
+            <div class="flex-1 overflow-y-auto p-0">
+                <div class="sticky top-0 bg-white border-b border-gray-100 px-6 py-2 text-xs font-bold text-gray-400 uppercase tracking-widest shadow-sm z-10">
+                    Danh sách từ vựng hiện tại
+                </div>
+                <div class="divide-y divide-gray-100" id="manager-list">
+                    <!-- Items injected here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRACTICE MODAL -->
+    <div class="fixed inset-0 bg-gray-900 z-50 flex flex-col hidden" id="practice-modal">
+        <!-- Modal Header -->
+        <div class="bg-gray-800 text-white px-6 py-4 flex justify-between items-center shadow-lg shrink-0">
+            <div class="flex items-center gap-3">
+                <button class="hover:bg-gray-700 p-2 rounded-full transition-colors" onclick="closePracticeModal()">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                </button>
+                <div>
+                    <h3 class="font-bold text-lg" id="practice-mode-title">Practice Mode</h3>
+                    <p class="text-xs text-gray-400" id="practice-topic-title">Topic 1: Education</p>
+                </div>
+            </div>
+            <!-- Score Counter -->
+            <div class="text-sm font-bold text-yellow-400 bg-gray-700 px-3 py-1 rounded-full border border-yellow-500/30 flex items-center gap-1 hidden" id="practice-score-container">
+                <span class="material-symbols-outlined text-base">check_circle</span>
+                <span id="practice-score-val">2/9</span>
+            </div>
+        </div>
+        <div class="flex flex-1 overflow-hidden">
+            <!-- Sidebar Menu -->
+            <div class="w-64 bg-gray-900 text-gray-300 border-r border-gray-700 md:flex flex-col p-4 gap-2" id="practice-sidebar">
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Exercises</p>
+                <button class="practice-nav-btn flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 hover:text-white transition-all text-left bg-emerald-600 text-white shadow-lg shadow-emerald-900/50" id="btn-flashcards" onclick="switchMode('flashcards')">
+                    <span class="material-symbols-outlined">style</span>
+                    <div><div class="font-bold">Flashcards</div><div class="text-[10px] opacity-80">Ôn tập nghĩa từ</div></div>
+                </button>
+                <button class="practice-nav-btn flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 hover:text-white transition-all text-left" id="btn-quiz" onclick="switchMode('quiz')">
+                    <span class="material-symbols-outlined">quiz</span>
+                    <div><div class="font-bold">Multiple Choice</div><div class="text-[10px] opacity-80">Trắc nghiệm</div></div>
+                </button>
+                <button class="practice-nav-btn flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 hover:text-white transition-all text-left" id="btn-fillblank" onclick="switchMode('fillblank')">
+                    <span class="material-symbols-outlined">keyboard</span>
+                    <div><div class="font-bold">Fill In The Blank</div><div class="text-[10px] opacity-80">Gõ từ còn thiếu</div></div>
+                </button>
+                <button class="practice-nav-btn flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 hover:text-white transition-all text-left" id="btn-builder" onclick="switchMode('builder')">
+                    <span class="material-symbols-outlined">construction</span>
+                    <div><div class="font-bold">Phrase Builder</div><div class="text-[10px] opacity-80">Sắp xếp cụm từ</div></div>
+                </button>
+            </div>
+            <!-- Content Area -->
+            <div class="flex-1 bg-gray-100 relative overflow-y-auto">
+                <!-- Mobile Nav -->
+                <div class="md:hidden bg-white border-b border-gray-200 p-2 flex overflow-x-auto gap-2 no-scrollbar" id="mobile-practice-nav">
+                    <button class="whitespace-nowrap px-4 py-2 rounded-lg text-sm font-bold bg-emerald-600 text-white" onclick="switchMode('flashcards')">Cards</button>
+                    <button class="whitespace-nowrap px-4 py-2 rounded-lg text-sm font-bold bg-white border border-gray-200 text-gray-600" onclick="switchMode('quiz')">Quiz</button>
+                    <button class="whitespace-nowrap px-4 py-2 rounded-lg text-sm font-bold bg-white border border-gray-200 text-gray-600" onclick="switchMode('fillblank')">Type</button>
+                    <button class="whitespace-nowrap px-4 py-2 rounded-lg text-sm font-bold bg-white border border-gray-200 text-gray-600" onclick="switchMode('builder')">Build</button>
+                </div>
+                <div class="max-w-3xl mx-auto p-4 md:p-10 h-full flex flex-col justify-center">
+                    <!-- FLASHCARDS -->
+                    <div class="practice-view w-full flex flex-col items-center" id="view-flashcards">
+                        <div class="perspective-1000 w-full max-w-lg aspect-[3/2] cursor-pointer group mb-8" onclick="flipCard()">
+                            <div class="card-inner relative w-full h-full text-center shadow-xl rounded-2xl" id="flashcard-inner">
+                                <!-- Front -->
+                                <div class="absolute inset-0 backface-hidden bg-white border border-gray-200 rounded-2xl flex flex-col items-center justify-center p-8">
+                                    <span class="text-xs font-bold text-gray-400 uppercase mb-4 tracking-widest">English</span>
+                                    <h2 class="text-3xl md:text-4xl font-extrabold text-emerald-900" id="fc-front">prepare for the future</h2>
+                                    <p class="text-gray-400 text-xs mt-8 font-medium bg-gray-50 px-3 py-1 rounded-full">Tap to flip</p>
+                                </div>
+                                <!-- Back -->
+                                <div class="absolute inset-0 backface-hidden rotate-y-180 bg-emerald-700 rounded-2xl flex flex-col items-center justify-between p-6 text-white relative overflow-hidden">
+                                    <div class="w-full text-center mt-2">
+                                        <span class="text-xs font-bold text-emerald-200 uppercase tracking-widest block mb-2">Meaning</span>
+                                        <h2 class="text-2xl font-bold leading-tight" id="fc-back-vi">chuẩn bị cho tương lai</h2>
+                                    </div>
+                                    <div class="w-full bg-emerald-800/50 p-3 rounded-xl backdrop-blur-sm border border-emerald-600/30">
+                                        <p class="text-sm italic text-emerald-50" id="fc-back-ex">"A good education is the best way to prepare for the future."</p>
+                                    </div>
+                                    <div class="mb-2 opacity-70 text-xs">Audio played automatically</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mastery Controls Below Card -->
+                        <div class="flex gap-4 mb-6 w-full justify-center">
+                            <button class="bg-rose-100 hover:bg-rose-200 text-rose-700 border border-rose-300 px-6 py-3 rounded-xl font-bold text-sm shadow-sm flex items-center gap-2 transition-all active:scale-95" id="btn-flash-unknown" onclick="markFlashcard(false)">
+                                <span class="material-symbols-outlined text-lg">close</span> Chưa thuộc
+                            </button>
+                            <button class="bg-emerald-100 hover:bg-emerald-200 text-emerald-700 border border-emerald-300 px-6 py-3 rounded-xl font-bold text-sm shadow-sm flex items-center gap-2 transition-all active:scale-95" id="btn-flash-known" onclick="markFlashcard(true)">
+                                <span class="material-symbols-outlined text-lg">check</span> Đã thuộc
+                            </button>
+                        </div>
+                        <div class="flex items-center gap-6 justify-center w-full">
+                            <button class="w-14 h-14 rounded-full bg-white text-gray-600 shadow hover:bg-gray-50 flex items-center justify-center transition-transform active:scale-95" onclick="prevCard()">
+                                <span class="material-symbols-outlined text-2xl">arrow_back</span>
+                            </button>
+                            <!-- No progress counter here -->
+                            <div class="w-14"></div>
+                        </div>
+                    </div>
+                    <!-- QUIZ -->
+                    <div class="practice-view hidden w-full max-w-2xl mx-auto" id="view-quiz">
+                        <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-8 text-center mb-6">
+                            <span class="text-xs font-bold text-emerald-600 uppercase tracking-widest mb-2 block">Choose the correct English phrase:</span>
+                            <h2 class="text-2xl font-bold text-gray-800 mb-6" id="quiz-question"></h2>
+                            <div class="grid grid-cols-1 gap-3" id="quiz-options"></div>
+                        </div>
+                        <div class="h-10 text-center font-bold" id="quiz-feedback"></div>
+                    </div>
+                    <!-- FILL IN BLANK -->
+                    <div class="practice-view hidden w-full max-w-2xl mx-auto" id="view-fillblank">
+                        <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-8 mb-6">
+                            <div class="flex justify-between items-center mb-6">
+                                <span class="text-xs font-bold text-emerald-600 uppercase tracking-widest bg-emerald-50 px-2 py-1 rounded">Type the missing phrase</span>
+                            </div>
+                            <p class="text-center text-gray-500 text-sm italic mb-4" id="fb-hint"></p>
+                            <p class="text-xl md:text-2xl leading-relaxed text-gray-800 font-serif mb-8 text-center" id="fb-sentence"></p>
+                            <div class="flex flex-col gap-3 w-full">
+                                <div class="flex gap-2">
+                                    <input autocomplete="off" class="custom-input flex-1 border border-gray-300 rounded-xl px-4 py-3 text-lg" id="fb-input" placeholder="Type answer here..." type="text">
+                                    <button class="bg-emerald-600 text-white px-6 py-3 rounded-xl font-bold shadow-md hover:bg-emerald-500 transition-colors" onclick="checkFillBlank()">Check</button>
+                                </div>
+                                <div class="flex justify-end">
+                                    <button class="text-xs font-bold text-gray-400 hover:text-emerald-600 underline" onclick="revealFillBlank()">I don't remember (Show Answer)</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-10 text-center font-bold text-lg" id="fb-feedback"></div>
+                        <div class="text-center mt-4 hidden" id="fb-continue-btn-container">
+                            <button class="bg-gray-800 text-white px-6 py-2 rounded-full font-bold hover:bg-gray-700 shadow-lg" onclick="nextPracticeItem()">Next Question →</button>
+                        </div>
+                    </div>
+                    <!-- PHRASE BUILDER -->
+                    <div class="practice-view hidden w-full max-w-2xl mx-auto" id="view-builder">
+                        <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-8 mb-6 min-h-[300px] flex flex-col">
+                            <div class="flex flex-col mb-4">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="text-xs font-bold text-emerald-600 uppercase tracking-widest bg-emerald-50 px-2 py-1 rounded">Phrase Builder</span>
+                                    <button class="text-emerald-600 hover:bg-emerald-50 p-1 rounded-full" onclick="speakBuilderTarget()"><span class="material-symbols-outlined">volume_up</span></button>
+                                </div>
+                            </div>
+                            <p class="text-center text-gray-600 font-semibold mb-6 border-b border-gray-100 pb-4 text-lg" id="sb-hint"></p>
+                            <div class="bg-gray-50 border-2 border-dashed border-gray-300 rounded-xl p-4 min-h-[80px] flex flex-wrap gap-2 items-center justify-center mb-6 transition-colors" id="sb-dropzone">
+                                <span class="text-gray-400 text-sm pointer-events-none select-none">Tap words below to build</span>
+                            </div>
+                            <div class="flex flex-wrap gap-2 justify-center" id="sb-source"></div>
+                        </div>
+                        <div class="flex justify-center gap-4 flex-wrap">
+                            <button class="bg-emerald-600 text-white px-8 py-3 rounded-xl font-bold shadow-lg shadow-emerald-200 hover:bg-emerald-500 active:scale-95 transition-all" onclick="checkBuilder()">Check Answer</button>
+                            <button class="bg-gray-200 text-gray-600 px-4 py-3 rounded-xl hover:bg-gray-300" onclick="resetBuilderRound()"><span class="material-symbols-outlined">refresh</span></button>
+                            <button class="bg-amber-100 text-amber-700 px-4 py-3 rounded-xl hover:bg-amber-200 font-bold text-sm" onclick="revealBuilder()">I don't remember</button>
+                        </div>
+                        <div class="h-10 text-center font-bold mt-4" id="sb-feedback"></div>
+                        <div class="text-center mt-2 hidden" id="sb-continue-container">
+                            <button class="text-emerald-600 font-bold hover:underline" onclick="nextPracticeItem()">Next Question →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <script>
+        const STORAGE_KEY = 'vstep_pro_final_v9';
+        let appData = [];
+        let currentTopic = null;
+        let selectedPhrase = "";
+        let userMastery = new Set(); 
+
+        function getInitialData() {
+            return [
+                {
+                    id: "g1", name: "Nền Tảng Cá Nhân", icon: "person",
+                    topics: [
+                        {
+                            id: "t1", title: "Topic 1: Education", examples: "Ngành học; môn học yêu thích; thói quen học tập; lợi ích học ngoại ngữ",
+                            vocab: [
+                                { en: "focus on practical skills", vi: "chú trọng kỹ năng thực hành", example: "Vocational schools often focus on practical skills to better prepare students." },
+                                { en: "develop essential academic skills", vi: "phát triển kỹ năng học thuật quan trọng", example: "University education helps students develop essential academic skills like critical reading." },
+                                { en: "foster critical thinking", vi: "bồi dưỡng tư duy phản biện", example: "Teachers should use open-ended questions to foster critical thinking in the classroom." },
+                                { en: "enhance students' creativity", vi: "tăng khả năng sáng tạo", example: "Art and music classes are designed to enhance students' creativity." },
+                                { en: "prepare for the future", vi: "chuẩn bị cho tương lai", example: "A good education is the best way to prepare for the future." },
+                                { en: "provide a supportive learning environment", vi: "tạo môi trường học hỗ trợ", example: "Schools must provide a supportive learning environment where every student feels safe." },
+                                { en: "improve students' learning outcomes", vi: "cải thiện kết quả học tập", example: "Using technology in class can significantly improve students' learning outcomes." },
+                                { en: "bridge the gap between theory and practice", vi: "thu hẹp khoảng cách giữa lý thuyết và thực hành", example: "Internships help bridge the gap between theory and practice." },
+                                { en: "face intense academic pressure", vi: "đối mặt áp lực học tập căng thẳng", example: "Many high school students face intense academic pressure during exam season." }
+                            ]
+                        },
+                        {
+                            id: "t2", title: "Topic 2: Work & Career", examples: "Công việc mơ ước; work-life balance; áp lực công việc",
+                            vocab: [
+                                { en: "achieve a better work-life balance", vi: "đạt cân bằng giữa công việc và cuộc sống", example: "Freelancing often allows people to achieve a better work-life balance." },
+                                { en: "enhance professional skills", vi: "nâng cao kỹ năng chuyên môn", example: "Employees should attend workshops to enhance professional skills." },
+                                { en: "build professional skills", vi: "xây dựng kỹ năng nghề nghiệp", example: "Internships are a great way to build professional skills early in your career." },
+                                { en: "develop strong communication skills", vi: "phát triển kỹ năng giao tiếp tốt", example: "Sales roles require you to develop strong communication skills." },
+                                { en: "gain hands-on experience", vi: "có kinh nghiệm thực tế", example: "Volunteering is a good way to gain hands-on experience in social work." },
+                                { en: "collaborate effectively with colleagues", vi: "hợp tác hiệu quả với đồng nghiệp", example: "Teamwork requires the ability to collaborate effectively with colleagues." },
+                                { en: "handle tasks efficiently", vi: "xử lý các nhiệm vụ hiệu quả", example: "Time management tools help workers handle tasks efficiently." },
+                                { en: "create a friendly working environment", vi: "tạo môi trường làm việc thân thiện", example: "Managers should strive to create a friendly working environment." },
+                                { en: "work under high pressure", vi: "làm việc dưới áp lực cao", example: "Doctors often have to work under high pressure in emergency rooms." },
+                                { en: "meet tight deadlines", vi: "kịp/đáp ứng các thời hạn gấp", example: "Journalists often have to meet tight deadlines." }
+                            ]
+                        },
+                        {
+                            id: "t3", title: "Topic 3: Family & Relationships", examples: "Nuclear families; bạn bè; hàng xóm; nuôi dạy con cái",
+                            vocab: [
+                                { en: "strengthen family bonds", vi: "thắt chặt tình cảm gia đình", example: "Family meals are a traditional way to strengthen family bonds." },
+                                { en: "bridge the generation gap", vi: "thu hẹp khoảng cách thế hệ", example: "Open communication can help bridge the generation gap between parents and children." },
+                                { en: "spend quality time together", vi: "dành thời gian chất lượng bên nhau", example: "It is important for couples to spend quality time together on weekends." },
+                                { en: "provide emotional support", vi: "hỗ trợ tinh thần", example: "Friends provide emotional support during difficult times." },
+                                { en: "resolve family conflicts", vi: "giải quyết mâu thuẫn trong gia đình", example: "We need to sit down and talk to resolve family conflicts peacefully." },
+                                { en: "maintain a healthy relationship with", vi: "duy trì mối quan hệ tốt với", example: "It takes effort to maintain a healthy relationship with your in-laws." },
+                                { en: "get along well with neighbors", vi: "hòa thuận với hàng xóm", example: "Living in a community is easier if you get along well with neighbors." },
+                                { en: "support children's development", vi: "hỗ trợ sự phát triển của trẻ", example: "Parents play a crucial role to support children's development." }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: "g2", name: "Lối Sống & Sức Khỏe", icon: "favorite",
+                    topics: [
+                        {
+                            id: "t4", title: "Topic 4: Health, Food & Diet", examples: "Thói quen ăn uống; món ăn yêu thích; tập thể dục",
+                            vocab: [
+                                { en: "lead to serious health issues", vi: "dẫn đến các vấn đề sức khỏe nghiêm trọng", example: "Smoking can lead to serious health issues like lung cancer." },
+                                { en: "stay in shape", vi: "giữ dáng", example: "I go to the gym three times a week to stay in shape." },
+                                { en: "maintain a balanced diet", vi: "duy trì chế độ ăn cân bằng", example: "To be healthy, you must maintain a balanced diet with plenty of vegetables." },
+                                { en: "lead a sedentary lifestyle", vi: "sống thụ động, ít vận động", example: "Office workers often lead a sedentary lifestyle." },
+                                { en: "boost the immune system", vi: "tăng cường hệ miễn dịch", example: "Vitamin C is known to boost the immune system." },
+                                { en: "consume processed food", vi: "tiêu thụ thực phẩm chế biến sẵn", example: "It is unhealthy to consume processed food every day." },
+                                { en: "burn calories", vi: "đốt cháy calo", example: "Swimming is an excellent way to burn calories." },
+                                { en: "develop healthy eating habits", vi: "hình thành thói quen ăn uống lành mạnh", example: "Parents should help children develop healthy eating habits early on." },
+                                { en: "have regular medical check-ups", vi: "khám sức khỏe định kỳ", example: "You should have regular medical check-ups to catch diseases early." },
+                                { en: "reduce the risk of chronic diseases", vi: "giảm nguy cơ bệnh mãn tính", example: "Exercise can reduce the risk of chronic diseases like diabetes." },
+                                { en: "raise public awareness about nutrition", vi: "nâng cao nhận thức về dinh dưỡng", example: "Campaigns are needed to raise public awareness about nutrition." }
+                            ]
+                        },
+                        {
+                            id: "t5", title: "Topic 5: Hobbies & Leisure", examples: "Sở thích; đọc sách; âm nhạc; xem phim; chơi thể thao",
+                            vocab: [
+                                { en: "relieve stress and anxiety", vi: "giảm căng thẳng và lo âu", example: "Listening to music helps me relieve stress and anxiety." },
+                                { en: "recharge my batteries", vi: "nạp lại năng lượng", example: "I like to sleep in on weekends to recharge my batteries." },
+                                { en: "expand my social circle", vi: "mở rộng các mối quan hệ", example: "Joining a club is a great way to expand my social circle." },
+                                { en: "boost creativity and imagination", vi: "tăng sáng tạo và trí tưởng tượng", example: "Reading fiction can boost creativity and imagination." },
+                                { en: "take up a new hobby", vi: "bắt đầu một sở thích mới", example: "Retirement is a perfect time to take up a new hobby like gardening." },
+                                { en: "engage in outdoor activities", vi: "tham gia hoạt động ngoài trời", example: "Children should engage in outdoor activities rather than playing video games." },
+                                { en: "improve physical fitness", vi: "cải thiện sức khỏe thể chất", example: "Sports help improve physical fitness and coordination." },
+                                { en: "build teamwork skills", vi: "xây dựng kỹ năng làm việc nhóm", example: "Playing football helps build teamwork skills." },
+                                { en: "limit screen time", vi: "hạn chế thời gian nhìn màn hình", example: "Experts recommend that we limit screen time before bed." }
+                            ]
+                        },
+                        {
+                            id: "t6", title: "Topic 6: Housing & Accommodation", examples: "Nhà hay căn hộ; sống ở thành phố hay nông thôn",
+                            vocab: [
+                                { en: "be equipped with modern amenities", vi: "được trang bị tiện nghi hiện đại", example: "The new apartment will be equipped with modern amenities like a smart gym." },
+                                { en: "be located in the heart of the city", vi: "nằm ở trung tâm thành phố", example: "The hotel is located in the heart of the city, near all major attractions." },
+                                { en: "create a cozy atmosphere", vi: "tạo không khí ấm cúng", example: "Warm lighting helps create a cozy atmosphere in the living room." },
+                                { en: "afford the high rent", vi: "chi trả được mức thuê nhà cao", example: "Students often cannot afford the high rent in the city center." },
+                                { en: "provide a sense of privacy", vi: "mang lại sự riêng tư", example: "Fences provide a sense of privacy for homeowners." },
+                                { en: "create a pleasant living environment", vi: "tạo môi trường sống dễ chịu", example: "Parks and trees create a pleasant living environment." },
+                                { en: "improve overall living conditions", vi: "cải thiện điều kiện sống", example: "The government aims to improve overall living conditions in rural areas." },
+                                { en: "renovate the house", vi: "sửa sang nhà", example: "We plan to renovate the house next summer." }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: "g3", name: "Xã Hội & Vấn Đề Hiện Đại", icon: "public",
+                    topics: [
+                        {
+                            id: "t7", title: "Topic 7: Technology & Media", examples: "Sử dụng điện thoại; mạng xã hội; quyền riêng tư; tin giả",
+                            vocab: [
+                                { en: "keep in touch with", vi: "giữ liên lạc với", example: "Social media makes it easy to keep in touch with old friends." },
+                                { en: "become addicted to social media", vi: "nghiện mạng xã hội", example: "Teenagers easily become addicted to social media." },
+                                { en: "increase productivity", vi: "tăng năng suất", example: "Automation tools can help increase productivity in the workplace." },
+                                { en: "keep up-to-date with the latest news", vi: "cập nhật tin tức mới nhất", example: "I use Twitter to keep up-to-date with the latest news." },
+                                { en: "rely heavily on technology", vi: "phụ thuộc nhiều vào công nghệ", example: "Modern businesses rely heavily on technology for daily operations." },
+                                { en: "distract students from studying", vi: "khiến học sinh xao nhãng việc học", example: "Smartphones can distract students from studying." },
+                                { en: "spend excessive screen time", vi: "dành quá nhiều thời gian dùng màn hình", example: "It is unhealthy to spend excessive screen time." },
+                                { en: "protect personal privacy", vi: "bảo vệ quyền riêng tư", example: "We need laws to protect personal privacy online." },
+                                { en: "spread misinformation and fake news", vi: "lan truyền tin giả", example: "Social networks sometimes spread misinformation and fake news." },
+                                { en: "expose children to online risks", vi: "khiến trẻ đối mặt rủi ro trực tuyến", example: "Unsupervised internet use can expose children to online risks." }
+                            ]
+                        },
+                        {
+                            id: "t8", title: "Topic 8: Environment", examples: "Air pollution; climate change; plastic waste; renewable energy",
+                            vocab: [
+                                { en: "protect the environment", vi: "bảo vệ môi trường", example: "Recycling is a simple way to protect the environment." },
+                                { en: "lead to serious health issues", vi: "gây vấn đề sức khỏe nghiêm trọng", example: "Air pollution can lead to serious health issues." },
+                                { en: "cause serious pollution", vi: "gây ô nhiễm nghiêm trọng", example: "Factories without filters cause serious pollution." },
+                                { en: "raise public awareness", vi: "nâng cao nhận thức cộng đồng", example: "We need to raise public awareness about climate change." },
+                                { en: "threaten natural habitats", vi: "đe dọa môi trường sống tự nhiên", example: "Deforestation threatens natural habitats of many species." },
+                                { en: "adopt a green lifestyle", vi: "theo đuổi lối sống xanh", example: "Many young people adopt a green lifestyle to save the planet." },
+                                { en: "use renewable energy", vi: "sử dụng năng lượng tái tạo", example: "We should use renewable energy like solar and wind power." },
+                                { en: "reduce carbon emissions", vi: "giảm khí thải carbon", example: "Electric cars help reduce carbon emissions." },
+                                { en: "conserve natural resources", vi: "bảo tồn tài nguyên thiên nhiên", example: "It is vital to conserve natural resources for future generations." },
+                                { en: "implement stricter environmental laws", vi: "áp dụng luật môi trường nghiêm ngặt", example: "Governments must implement stricter environmental laws." },
+                                { en: "face global warming", vi: "đối mặt với sự nóng lên toàn cầu", example: "The world is facing global warming and its consequences." }
+                            ]
+                        },
+                        {
+                            id: "t9", title: "Topic 9: Travel & Culture", examples: "Kỳ nghỉ; lễ hội; public transportation; traffic jams",
+                            vocab: [
+                                { en: "experience local culture and cuisine", vi: "trải nghiệm văn hóa và ẩm thực địa phương", example: "Tourists love to experience local culture and cuisine." },
+                                { en: "broaden my mind", vi: "mở mang hiểu biết", example: "Traveling helps me broaden my mind." },
+                                { en: "preserve cultural heritage", vi: "bảo tồn di sản văn hóa", example: "We must preserve cultural heritage for our children." },
+                                { en: "boost the local economy", vi: "thúc đẩy kinh tế địa phương", example: "Tourism can significantly boost the local economy." },
+                                { en: "cause environmental damage", vi: "gây hại môi trường", example: "Mass tourism can cause environmental damage." },
+                                { en: "promote cultural tourism", vi: "thúc đẩy du lịch văn hóa", example: "The city launched a campaign to promote cultural tourism." },
+                                { en: "have negative impacts on local communities", vi: "gây ảnh hưởng tiêu cực lên cộng đồng", example: "Over-tourism can have negative impacts on local communities." },
+                                { en: "develop efficient transport systems", vi: "phát triển hệ thống giao thông hiệu quả", example: "Cities need to develop efficient transport systems to reduce traffic." },
+                                { en: "use public transport", vi: "sử dụng phương tiện công cộng", example: "I use public transport to get to work." },
+                                { en: "reduce traffic congestion", vi: "giảm tắc đường", example: "Building a subway system helps reduce traffic congestion." }
+                            ]
+                        },
+                        {
+                            id: "t10", title: "Topic 10: Social Issues", examples: "Tội phạm; chi tiêu của chính phủ; làm từ thiện",
+                            vocab: [
+                                { en: "commit a crime", vi: "phạm tội", example: "Poverty sometimes drives people to commit a crime." },
+                                { en: "reduce the crime rate", vi: "giảm tỷ lệ tội phạm", example: "Better education can help reduce the crime rate." },
+                                { en: "provide financial aid", vi: "hỗ trợ tài chính", example: "The government should provide financial aid to the poor." },
+                                { en: "improve living standards", vi: "cải thiện mức sống", example: "Economic growth helps improve living standards." },
+                                { en: "create more job opportunities", vi: "tạo thêm việc làm", example: "New factories create more job opportunities for locals." },
+                                { en: "support disadvantaged people", vi: "hỗ trợ người yếu thế", example: "We should support disadvantaged people in our community." },
+                                { en: "participate in volunteer work", vi: "tham gia tình nguyện", example: "Students are encouraged to participate in volunteer work." },
+                                { en: "make a positive contribution to society", vi: "đóng góp tích cực cho xã hội", example: "Everyone can make a positive contribution to society." },
+                                { en: "develop a sense of responsibility", vi: "hình thành tinh thần trách nhiệm", example: "Chores help children develop a sense of responsibility." },
+                                { en: "regulate media content", vi: "kiểm soát nội dung truyền thông", example: "It is difficult to regulate media content on the internet." }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: "g4", name: "Kinh Tế & Tiêu Dùng", icon: "shopping_bag",
+                    topics: [
+                        {
+                            id: "t11", title: "Topic 11: Shopping", examples: "Mua online hay trực tiếp; thói quen mua sắm; ảnh hưởng của quảng cáo",
+                            vocab: [
+                                { en: "keep up with the latest trends", vi: "bắt kịp xu hướng mới", example: "Teenagers always try to keep up with the latest trends." },
+                                { en: "make impulsive purchases", vi: "mua sắm bốc đồng", example: "Sales often cause people to make impulsive purchases." },
+                                { en: "provide excellent customer service", vi: "mang lại dịch vụ khách hàng tốt", example: "Businesses must provide excellent customer service to retain clients." },
+                                { en: "influence consumer behavior", vi: "ảnh hưởng hành vi người tiêu dùng", example: "Advertising has the power to influence consumer behavior." },
+                                { en: "purchase essential items", vi: "mua nhu yếu phẩm", example: "During the lockdown, people could only purchase essential items." },
+                                { en: "shop online regularly", vi: "thường xuyên mua online", example: "I shop online regularly because it is convenient." },
+                                { en: "look for good deals", vi: "săn giá tốt", example: "I always look for good deals on Black Friday." },
+                                { en: "compare prices before buying", vi: "so sánh giá trước khi mua", example: "You should compare prices before buying expensive electronics." },
+                                { en: "reduce unnecessary spending", vi: "giảm chi tiêu dư thừa", example: "Budgeting helps reduce unnecessary spending." },
+                                { en: "support sustainable consumption", vi: "ủng hộ tiêu dùng bền vững", example: "Buying local products is a way to support sustainable consumption." }
+                            ]
+                        },
+                        {
+                            id: "t12", title: "Topic 12: Money & Finances", examples: "Savings; cashless payment",
+                            vocab: [
+                                { en: "manage personal finances wisely", vi: "quản lý tài chính cá nhân thông minh", example: "Young adults need to learn to manage personal finances wisely." },
+                                { en: "waste money on unnecessary things", vi: "phung phí tiền", example: "Don't waste money on unnecessary things you don't use." },
+                                { en: "cover daily expenses", vi: "chi trả chi phí sinh hoạt", example: "His salary is barely enough to cover daily expenses." },
+                                { en: "save money for the future", vi: "tiết kiệm cho tương lai", example: "It is crucial to save money for the future." },
+                                { en: "avoid unnecessary expenses", vi: "tránh chi tiêu dư thừa", example: "Cook at home to avoid unnecessary expenses." },
+                                { en: "struggle with rising living costs", vi: "chật vật vì chi phí tăng", example: "Many families struggle with rising living costs." },
+                                { en: "reduce financial pressure", vi: "giảm áp lực tài chính", example: "A second job can help reduce financial pressure." }
+                            ]
+                        }
+                    ]
+                }
+            ];
+    }
+
+    function init() {
+        const storedData = localStorage.getItem('vstep_app_data_v3');
+        if (storedData) {
+            try { appData = JSON.parse(storedData); }
+            catch(e) { appData = getInitialData(); }
+        } else {
+            appData = getInitialData();
+            localStorage.setItem('vstep_app_data_v3', JSON.stringify(appData));
+        }
+
+        const storedMastery = localStorage.getItem('vstep_mastery_set');
+        if (storedMastery) { userMastery = new Set(JSON.parse(storedMastery)); }
+        
+        renderNav();
+        updateGlobalProgress();
+        loadTopic(appData[0].topics[0].id, appData[0]);
+    }
+
+    function resetData() {
+        if(confirm("Xóa toàn bộ dữ liệu học tập?")) {
+            userMastery.clear();
+            localStorage.removeItem('vstep_mastery_set');
+            localStorage.removeItem('vstep_app_data_v3');
+            location.reload();
+        }
+    }
+
+    function saveAppData() {
+        localStorage.setItem('vstep_app_data_v3', JSON.stringify(appData));
+        if(currentTopic) renderVocabGrid(currentTopic);
+        renderNav();
+    }
+
+    function saveMastery() {
+        localStorage.setItem('vstep_mastery_set', JSON.stringify([...userMastery]));
+        updateGlobalProgress();
+        renderNav(); 
+        if(currentTopic) renderVocabGrid(currentTopic);
+    }
+
+    function setMastery(phrase, isMastered) {
+        if (isMastered) userMastery.add(phrase);
+        else userMastery.delete(phrase);
+        saveMastery();
+    }
+
+    function updateGlobalProgress() {
+        let total = 0;
+        appData.forEach(g => g.topics.forEach(t => total += t.vocab.length));
+        const mastered = userMastery.size;
+        const pct = total > 0 ? Math.round((mastered / total) * 100) : 0;
+        document.getElementById('global-progress-text').innerText = `${mastered}/${total}`;
+        document.getElementById('global-progress-bar').style.width = `${pct}%`;
+    }
+
+    // --- MANAGER MODAL ---
+    function openManagerModal() {
+        if(!currentTopic) return;
+        document.getElementById('manager-modal').classList.remove('hidden');
+        renderManagerList();
+    }
+    function closeManagerModal() { document.getElementById('manager-modal').classList.add('hidden'); }
+
+    function renderManagerList() {
+        const list = document.getElementById('manager-list');
+        list.innerHTML = '';
+        currentTopic.vocab.forEach((v, idx) => {
+            const row = document.createElement('div');
+            row.className = "manager-row flex justify-between items-center px-6 py-3";
+            row.innerHTML = `
+                <div>
+                    <div class="font-bold text-gray-800">${v.en}</div>
+                    <div class="text-xs text-gray-500">${v.vi}</div>
+                </div>
+                ${v.isCustom ? 
+                    `<button onclick="deleteVocab(${idx})" class="text-rose-500 hover:bg-rose-50 p-2 rounded-full transition-colors" title="Xóa"><span class="material-symbols-outlined">delete</span></button>` 
+                    : `<span class="material-symbols-outlined text-gray-300 text-sm" title="Từ vựng mặc định">lock</span>`
+                }
+            `;
+            list.appendChild(row);
+        });
+    }
+
+    function saveNewVocab() {
+        const en = document.getElementById('new-vocab-en').value.trim();
+        const vi = document.getElementById('new-vocab-vi').value.trim();
+        const ex = document.getElementById('new-vocab-ex').value.trim();
+        if(!en || !vi) { alert("Cần nhập tiếng Anh và tiếng Việt"); return; }
+        
+        currentTopic.vocab.unshift({ en: en, vi: vi, example: ex || en, isCustom: true });
+        saveAppData();
+        document.getElementById('new-vocab-en').value = '';
+        document.getElementById('new-vocab-vi').value = '';
+        document.getElementById('new-vocab-ex').value = '';
+        renderManagerList();
+    }
+
+    function deleteVocab(index) {
+        if(confirm("Bạn có chắc muốn xóa từ này?")) {
+            const word = currentTopic.vocab[index].en;
+            userMastery.delete(word); 
+            saveMastery();
+            currentTopic.vocab.splice(index, 1);
+            saveAppData();
+            renderManagerList();
+        }
+    }
+
+    // --- NAVIGATION ---
+    function renderNav() {
+        const nav = document.getElementById('group-nav');
+        nav.innerHTML = '';
+        appData.forEach(group => {
+            const groupDiv = document.createElement('div');
+            groupDiv.className = "mb-2";
+            groupDiv.innerHTML = `<div class="px-3 mb-2 text-xs font-bold text-gray-400 uppercase tracking-widest flex items-center gap-2"><span class="material-symbols-outlined text-sm">${group.icon}</span><span class="hidden md:inline">${group.name}</span></div>`;
+            group.topics.forEach(topic => {
+                const total = topic.vocab.length;
+                const mastered = topic.vocab.filter(v => userMastery.has(v.en)).length;
+                const pct = total > 0 ? Math.round((mastered/total)*100) : 0;
+                
+                const btn = document.createElement('button');
+                btn.className = `w-full text-left px-3 py-2 rounded-lg text-sm mb-1 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors flex flex-col gap-1 group relative overflow-hidden`;
+                btn.id = `nav-${topic.id}`;
+                btn.innerHTML = `
+                    <div class="flex justify-between items-center w-full relative z-10">
+                        <span class="truncate font-medium">${topic.title.split(':')[1].trim()}</span>
+                        <span class="text-[10px] bg-gray-100 px-1.5 rounded text-gray-500">${mastered}/${total}</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-100 rounded-full overflow-hidden relative z-10"><div class="h-full bg-emerald-400 transition-all" style="width: ${pct}%"></div></div>
+                    <div class="w-1 h-full bg-emerald-500 absolute left-0 top-0 bottom-0 opacity-0 transition-opacity nav-indicator"></div>
+                `;
+                btn.onclick = () => loadTopic(topic.id, group);
+                groupDiv.appendChild(btn);
+            });
+            nav.appendChild(groupDiv);
+        });
+    }
+
+    function loadTopic(topicId, group) {
+        if(!group) { for(const g of appData) { const t = g.topics.find(x => x.id === topicId); if(t) { group = g; break; } } }
+        const topic = group.topics.find(t => t.id === topicId);
+        currentTopic = topic;
+
+        document.querySelectorAll('nav button').forEach(b => {
+            b.classList.remove('bg-emerald-100', 'text-emerald-800');
+            b.querySelector('.nav-indicator').classList.add('opacity-0');
+        });
+        document.getElementById(`nav-${topicId}`).classList.add('bg-emerald-100', 'text-emerald-800');
+        document.getElementById(`nav-${topicId}`).querySelector('.nav-indicator').classList.remove('opacity-0');
+
+        document.getElementById('empty-state').classList.add('hidden');
+        document.getElementById('topic-header').classList.remove('hidden');
+        document.getElementById('topic-header').classList.add('animate-slide-up');
+        document.getElementById('vocab-grid').classList.remove('hidden');
+        
+        document.getElementById('topic-group-tag').innerText = group.name;
+        document.getElementById('topic-title').innerText = topic.title;
+        const masteredCount = topic.vocab.filter(v => userMastery.has(v.en)).length;
+        document.getElementById('vocab-count').innerText = `${masteredCount}/${topic.vocab.length} thuộc`;
+        
+        const exs = topic.examples.split(';').map(e => e.trim()).filter(e=>e);
+        document.getElementById('topic-examples').innerHTML = exs.map(e => `<span class="bg-white border border-amber-200 text-amber-800 px-2 py-1 rounded text-xs font-medium shadow-sm">${e}</span>`).join('');
+
+        renderVocabGrid(topic);
+    }
+
+    function renderVocabGrid(topic) {
+        const grid = document.getElementById('vocab-grid');
+        grid.innerHTML = '';
+        topic.vocab.forEach((v) => {
+            const isMastered = userMastery.has(v.en);
+            const card = document.createElement('div');
+            card.className = `vocab-card p-6 rounded-xl border border-gray-100 flex flex-col justify-between h-full group relative overflow-hidden cursor-pointer hover:border-emerald-300 ${isMastered ? 'mastered' : 'bg-white'}`;
+            card.onclick = (e) => { if(!e.target.closest('button')) addToQuickBuilder(v.en); };
+            card.innerHTML = `
+                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-emerald-100 to-transparent rounded-bl-full opacity-50"></div>
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-xl font-bold text-gray-800 group-hover:text-emerald-700 transition-colors pr-8">${v.en}</h4>
+                    </div>
+                    <p class="text-emerald-600 font-semibold text-sm mb-4 pb-4 border-b border-gray-100">${v.vi}</p>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-gray-500 text-sm italic bg-gray-50 p-3 rounded-lg border-l-4 border-emerald-300">"${v.example}"</p>
+                </div>
+                <div class="mt-2 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[10px] text-emerald-500 font-bold bg-emerald-50 px-2 py-1 rounded">Click to add phrase</span></div>
+            `;
+            grid.appendChild(card);
+        });
+    }
+
+    // --- QUICK BUILDER ---
+    function addToQuickBuilder(phrase) {
+        selectedPhrase = phrase;
+        document.getElementById('qs-dropzone').innerHTML = `<span class="text-emerald-800 font-bold">${phrase}</span>`;
+        document.getElementById('qs-dropzone').classList.replace('bg-white/10', 'bg-white');
+    }
+    function resetQuickBuilder() {
+        selectedPhrase = "";
+        const dz = document.getElementById('qs-dropzone');
+        if(dz) {
+            dz.innerHTML = `<span id="qs-placeholder" class="animate-bounce-hint">(Chọn từ vựng bên dưới)</span>`;
+            dz.classList.add('bg-white/10', 'border-dashed', 'text-emerald-200');
+            dz.classList.remove('bg-white', 'border-solid', 'border-emerald-500', 'shadow-sm');
+        }
+    }
+    function speakQuickSentence() {
+        const starter = document.getElementById('qs-starter').value;
+        if(!selectedPhrase) { alert("Chọn một từ vựng bên dưới!"); return; }
+        speakText(`${starter} ${selectedPhrase}.`);
+    }
+
+    function downloadSource() {
+        const htmlContent = document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], {type: 'text/html'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'vstep-trainer.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+    }
+
+    // --- PRACTICE LOGIC ---
+    let practiceQueue = [];
+    let currentPracticeItem = null;
+    let isMasteryMode = false;
+
+    function startMasteryReview() { openPracticeModal('mastery'); }
+
+    function openPracticeModal(mode) {
+        isMasteryMode = (mode === 'mastery');
+        practiceQueue = [];
+
+        if (isMasteryMode) {
+            // MASTERY CHECK
+            let masteredWords = [];
+            appData.forEach(g => g.topics.forEach(t => t.vocab.forEach(v => {
+                if (userMastery.has(v.en)) masteredWords.push(v);
+            })));
+
+            if(masteredWords.length === 0) {
+                alert("Bạn chưa có từ vựng nào 'Đã thuộc' để kiểm tra.");
+                return;
+            }
+
+            masteredWords.sort(() => Math.random() - 0.5);
+            const sessionWords = masteredWords.slice(0, 10);
+            
+            sessionWords.forEach(word => {
+                practiceQueue.push({ word: word, type: 'quiz' });
+                practiceQueue.push({ word: word, type: 'fillblank' });
+                practiceQueue.push({ word: word, type: 'builder' });
+            });
+            
+            document.getElementById('practice-topic-title').innerText = "Kiểm tra tổng hợp từ đã thuộc";
+            document.getElementById('practice-sidebar').classList.add('hidden');
+            document.getElementById('practice-sidebar').classList.remove('md:flex');
+            document.getElementById('mobile-practice-nav').classList.add('hidden');
+            document.getElementById('practice-score-container').classList.remove('hidden');
+
+        } else {
+            // TOPIC PRACTICE
+            if(!currentTopic) return;
+            const words = [...currentTopic.vocab].sort(() => Math.random() - 0.5);
+            words.forEach(w => practiceQueue.push({ word: w, type: 'flashcards' }));
+            
+            document.getElementById('practice-topic-title').innerText = currentTopic.title;
+            document.getElementById('practice-sidebar').classList.remove('hidden');
+            document.getElementById('practice-sidebar').classList.add('md:flex');
+            document.getElementById('mobile-practice-nav').classList.remove('hidden');
+            document.getElementById('practice-score-container').classList.add('hidden');
+        }
+
+        document.getElementById('practice-modal').classList.remove('hidden');
+        updateScoreDisplay();
+        loadNextPracticeItem();
+    }
+
+    function closePracticeModal() { document.getElementById('practice-modal').classList.add('hidden'); }
+
+    function switchMode(type) {
+        if(isMasteryMode) return; 
+        
+        practiceQueue = [];
+        const words = [...currentTopic.vocab].sort(() => Math.random() - 0.5);
+        words.forEach(w => practiceQueue.push({ word: w, type: type }));
+        
+        document.querySelectorAll('.practice-nav-btn').forEach(b => b.classList.remove('bg-emerald-600', 'text-white', 'shadow-lg'));
+        const btn = document.getElementById(`btn-${type}`);
+        if(btn) btn.classList.add('bg-emerald-600', 'text-white', 'shadow-lg');
+        
+        updateScoreDisplay(); 
+        loadNextPracticeItem();
+    }
+
+    function loadNextPracticeItem() {
+        if(practiceQueue.length === 0) {
+            alert(isMasteryMode ? "Hoàn thành kiểm tra tổng hợp!" : "Hết bài tập!");
+            closePracticeModal();
+            return;
+        }
+        currentPracticeItem = practiceQueue.shift();
+        
+        document.querySelectorAll('.practice-view').forEach(v => v.classList.add('hidden'));
+        document.getElementById(`view-${currentPracticeItem.type}`).classList.remove('hidden');
+
+        if(currentPracticeItem.type === 'flashcards') setupFlashcard(currentPracticeItem);
+        else if(currentPracticeItem.type === 'quiz') setupQuiz(currentPracticeItem);
+        else if(currentPracticeItem.type === 'fillblank') setupFillBlank(currentPracticeItem);
+        else if(currentPracticeItem.type === 'builder') setupBuilder(currentPracticeItem);
+    }
+
+    function updateScoreDisplay() {
+        if(isMasteryMode) {
+             const total = practiceQueue.length + 1;
+             document.getElementById('practice-score-val').innerText = `${total} left`;
+        } else {
+             if(currentTopic) {
+                 const masteredInTopic = currentTopic.vocab.filter(v => userMastery.has(v.en)).length;
+                 document.getElementById('practice-score-val').innerText = `${masteredInTopic}/${currentTopic.vocab.length}`;
+             }
+        }
+    }
+
+    function nextPracticeItem() {
+        updateScoreDisplay();
+        loadNextPracticeItem();
+    }
+    function prevPracticeItem() { alert("No back available"); }
+
+    // 1. Flashcard
+    function setupFlashcard(item) {
+        const w = item.word;
+        document.getElementById('fc-front').innerText = w.en;
+        document.getElementById('fc-back-vi').innerText = w.vi;
+        document.getElementById('fc-back-ex').innerText = `"${w.example}"`;
+        document.getElementById('flashcard-inner').parentElement.classList.remove('card-flipped');
+    }
+    function flipCard() {
+        const el = document.getElementById('flashcard-inner').parentElement;
+        el.classList.toggle('card-flipped');
+        if(el.classList.contains('card-flipped')) speakText(currentPracticeItem.word.en);
+    }
+    function markFlashcard(known) {
+        const word = currentPracticeItem.word.en;
+        
+        const btnId = known ? 'btn-flash-known' : 'btn-flash-unknown';
+        const btn = document.getElementById(btnId);
+        if(btn) {
+            btn.classList.add(known ? 'flash-success' : 'flash-fail');
+            setTimeout(() => btn.classList.remove(known ? 'flash-success' : 'flash-fail'), 300);
+        }
+
+        setMastery(word, known);
+        
+        setTimeout(() => {
+            nextPracticeItem();
+        }, 400); 
+    }
+    function prevCard() { prevPracticeItem(); } 
+    function nextCard() { nextPracticeItem(); }
+
+    // 2. Quiz
+    function setupQuiz(item) {
+        const correct = item.word;
+        document.getElementById('quiz-question').innerText = correct.vi;
+        document.getElementById('quiz-feedback').innerText = "";
+        
+        let allWords = [];
+        appData.forEach(g => g.topics.forEach(t => allWords.push(...t.vocab)));
+        let opts = allWords.filter(w => w.en !== correct.en).sort(()=>0.5-Math.random()).slice(0,3);
+        opts.push(correct);
+        opts.sort(()=>0.5-Math.random());
+
+        const container = document.getElementById('quiz-options');
+        container.innerHTML = '';
+        opts.forEach(w => {
+            const btn = document.createElement('button');
+            btn.className = "w-full p-4 text-left bg-gray-50 hover:bg-emerald-50 border border-gray-200 rounded-xl font-medium transition-all text-gray-700";
+            btn.innerText = w.en;
+            btn.onclick = () => {
+                if(w.en === correct.en) {
+                    btn.className = "w-full p-4 text-left bg-emerald-500 text-white border border-emerald-600 rounded-xl font-medium";
+                    document.getElementById('quiz-feedback').innerHTML = "<span class='text-emerald-600'>Correct!</span>";
+                    if (!userMastery.has(correct.en)) setMastery(correct.en, true);
+                    updateScoreDisplay();
+                    setTimeout(nextPracticeItem, 800);
+                } else {
+                    btn.className = "w-full p-4 text-left bg-red-500 text-white border border-red-600 rounded-xl font-medium";
+                    document.getElementById('quiz-feedback').innerHTML = "<span class='text-red-500'>Incorrect!</span>";
+                    if (userMastery.has(correct.en)) { setMastery(correct.en, false); updateScoreDisplay(); }
+                }
+            };
+            container.appendChild(btn);
+        });
+    }
+
+    // 3. Fill Blank
+    function setupFillBlank(item) {
+        const w = item.word;
+        document.getElementById('fb-hint').innerText = `Meaning: ${w.vi}`;
+        const maskedEx = w.example.replace(new RegExp(w.en, 'gi'), "_______");
+        document.getElementById('fb-sentence').innerText = maskedEx;
+        document.getElementById('fb-input').value = "";
+        document.getElementById('fb-input').disabled = false;
+        document.getElementById('fb-input').classList.remove('hidden');
+        document.getElementById('fb-feedback').innerText = "";
+        document.getElementById('fb-continue-btn-container').classList.add('hidden');
+        document.getElementById('fb-input').focus();
+        
+        document.getElementById('fb-input').onkeydown = (e) => { if(e.key==='Enter') checkFillBlank(); };
+    }
+    function checkFillBlank() {
+        const val = document.getElementById('fb-input').value.trim().toLowerCase();
+        const correct = currentPracticeItem.word.en.toLowerCase();
+        if(val === correct) {
+            document.getElementById('fb-input').classList.add('border-emerald-500', 'bg-emerald-50');
+            document.getElementById('fb-feedback').innerHTML = "<span class='text-emerald-600'>Correct!</span>";
+            if (!userMastery.has(currentPracticeItem.word.en)) { setMastery(currentPracticeItem.word.en, true); updateScoreDisplay(); }
+            setTimeout(nextPracticeItem, 1000);
+        } else {
+            document.getElementById('fb-input').classList.add('border-red-300', 'bg-red-50');
+            document.getElementById('fb-feedback').innerHTML = "<span class='text-red-500'>Try again!</span>";
+            if (userMastery.has(currentPracticeItem.word.en)) { setMastery(currentPracticeItem.word.en, false); updateScoreDisplay(); }
+        }
+    }
+    function revealFillBlank() {
+        document.getElementById('fb-input').value = currentPracticeItem.word.en;
+        if (isMasteryMode) { userMastery.delete(currentPracticeItem.word.en); saveMastery(); updateScoreDisplay(); }
+        document.getElementById('fb-continue-btn-container').classList.remove('hidden');
+    }
+
+    // 4. Builder
+    let sbUserWords = [], sbTargetWords = [], sbShuffledIndices = [], sbCurrentItem = null;
+    function setupBuilder(item) {
+        sbCurrentItem = item;
+        const phrase = item.word.en;
+        // Robust split
+        const cleanPhrase = phrase.replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,"");
+        sbTargetWords = cleanPhrase.trim().split(/\s+/).filter(w=>w.length>0);
+        
+        sbUserWords = [];
+        // Indices for uniqueness
+        sbShuffledIndices = sbTargetWords.map((_, i) => i).sort(() => Math.random() - 0.5);
+        
+        document.getElementById('sb-hint').innerText = `Meaning: "${item.word.vi}"`;
+        document.getElementById('sb-feedback').innerText = "";
+        document.getElementById('sb-continue-container').classList.add('hidden');
+        renderBuilderUI();
+    }
+    function renderBuilderUI() {
+        const drop = document.getElementById('sb-dropzone');
+        drop.innerHTML = '';
+        if(sbUserWords.length === 0) {
+             drop.innerHTML = `<span class="text-gray-400 text-sm pointer-events-none select-none">Tap words below to build</span>`;
+        }
+        sbUserWords.forEach((wObj, arrIdx) => {
+            const b = document.createElement('button');
+            b.className = "word-chip bg-white border border-emerald-200 text-emerald-900 px-3 py-1.5 rounded-lg font-bold shadow-sm m-1";
+            b.innerText = wObj.word;
+            b.onclick = () => { sbUserWords.splice(arrIdx, 1); renderBuilderUI(); };
+            drop.appendChild(b);
+        });
+        
+        const source = document.getElementById('sb-source');
+        source.innerHTML = '';
+        sbShuffledIndices.forEach(origIdx => {
+            if(!sbUserWords.find(u => u.idx === origIdx)) {
+                const word = sbTargetWords[origIdx];
+                const b = document.createElement('button');
+                b.className = "word-chip bg-emerald-600 text-white px-3 py-1.5 rounded-lg font-bold shadow-md hover:bg-emerald-500 m-1";
+                b.innerText = word;
+                b.onclick = () => { sbUserWords.push({word: word, idx: origIdx}); renderBuilderUI(); };
+                source.appendChild(b);
+            }
+        });
+    }
+    function checkBuilder() {
+        const constructed = sbUserWords.map(u => u.word).join(' ');
+        const target = sbTargetWords.join(' ');
+        if(constructed.toLowerCase() === target.toLowerCase()) {
+            document.getElementById('sb-dropzone').classList.add('bg-green-100');
+            document.getElementById('sb-feedback').innerHTML = "<span class='text-green-600'>Correct!</span>";
+            speakText(sbCurrentItem.word.en);
+            if (!userMastery.has(sbCurrentItem.word.en)) { setMastery(sbCurrentItem.word.en, true); updateScoreDisplay(); }
+            setTimeout(nextPracticeItem, 1500);
+        } else {
+            document.getElementById('sb-feedback').innerHTML = "<span class='text-red-500'>Incorrect order.</span>";
+            if (isMasteryMode) { userMastery.delete(sbCurrentItem.word.en); saveMastery(); updateScoreDisplay(); }
+        }
+    }
+    function resetBuilderRound() { sbUserWords = []; renderBuilderUI(); }
+    function revealBuilder() {
+        sbUserWords = sbTargetWords.map((w, i) => ({word: w, idx: i}));
+        renderBuilderUI();
+        if(isMasteryMode) { userMastery.delete(sbCurrentItem.word.en); saveMastery(); updateScoreDisplay(); }
+        document.getElementById('sb-continue-container').classList.remove('hidden');
+    }
+    function speakBuilderTarget() { speakText(sbCurrentItem.word.en); }
+
+    function speakText(text) {
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = 'en-US';
+        window.speechSynthesis.speak(u);
+    }
+
+    function downloadSource() {
+        const htmlContent = document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], {type: 'text/html'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'vstep-trainer.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+    }
+
+    init();
+</script>
+
+</div></body></html>
